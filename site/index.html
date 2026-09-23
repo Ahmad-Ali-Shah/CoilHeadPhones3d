@@ -578,9 +578,8 @@
     font-weight: 800 !important;
     letter-spacing: -0.02em !important;
     text-transform: uppercase !important;
-    line-height: 1.0 !important;
-    overflow-wrap: normal !important;
-    word-break: keep-all !important;
+    line-height: 1.12 !important;
+    overflow-wrap: break-word !important;
   }
 
   .profile_desc p {
@@ -591,13 +590,12 @@
   }
 
   .benefits_text h2 {
-    font-size: clamp(2rem, 3.8vw, 4.5rem) !important;
+    font-size: clamp(2rem, 3.8vw, 4.2rem) !important;
     font-weight: 800 !important;
     text-transform: uppercase !important;
-    line-height: 1.0 !important;
+    line-height: 1.12 !important;
     letter-spacing: -0.01em !important;
-    overflow-wrap: normal !important;
-    word-break: keep-all !important;
+    overflow-wrap: break-word !important;
   }
 
   .benefits_text p {
@@ -1031,13 +1029,23 @@
   }
 
   h2[data-anim='chars-mask'],
-  .heading-style-h2 [data-anim='chars-mask'] {
-    line-height: 1.2;
+  .heading-style-h2 [data-anim='chars-mask'],
+  .benefits_text h2 {
+    line-height: 1.14 !important;
+  }
+
+  h2[data-anim='chars-mask'] .line-mask,
+  .heading-style-h2 [data-anim='chars-mask'] .line-mask,
+  .benefits_text h2 .line-mask {
+    overflow: hidden !important;
+    margin-top: 0 !important;
+    padding-bottom: 0.04em !important;
   }
 
   h2[data-anim='chars-mask'] .line-mask:not(:first-child),
-  .heading-style-h2 [data-anim='chars-mask']:not(:first-child) .line-mask {
-    margin-top: -0.35em;
+  .heading-style-h2 [data-anim='chars-mask']:not(:first-child) .line-mask,
+  .benefits_text h2 .line-mask:not(:first-child) {
+    margin-top: 0.06em !important;
   }
 
   .carousel_title-bis-collection div[data-anim='chars-mask'] {
@@ -1888,7 +1896,7 @@
   <path d="M0.5 8.5L0.499999 2.5C0.499998 1.39543 1.39543 0.500001 2.5 0.500001L8.5 0.499999" stroke="currentColor" stroke-linecap="round"/>
 </svg></div></div><p data-anim="lines-mask">Bold and stealth. Textured carbon-infused composite that repels smudges and fingerprints.</p><div class="corner-right"><div class="icon-embed-xtiny w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 9 9" fill="none">
   <path d="M8.5 0.5L8.5 6.5C8.5 7.60457 7.60457 8.5 6.5 8.5L0.500001 8.5" stroke="currentColor" stroke-linecap="round"/>
-</svg></div></div></div></div></div></div></div></div></div></div></div></section><section id="benefits-1" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Flat baffles</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">Angled <br/>driver</h2></div><p data-anim="lines-mask">Flat baffles miss the ear. Ours sits at eighteen degrees toward the ear canal, so the forty millimeter driver fires straight at you instead of past you.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div><div class="div-block"><div class="benefits_nav"><a href="#benefits-1" class="benefits_icon-wrapper w-inline-block"><div class="benefits_icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+</svg></div></div></div></div></div></div></div></div></div></div></div></section><section id="benefits-1" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Flat baffles</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">Angled<br/>Driver</h2></div><p data-anim="lines-mask">Flat baffles miss the ear. Ours sits at eighteen degrees toward the ear canal, so the forty millimeter driver fires straight at you instead of past you.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div><div class="div-block"><div class="benefits_nav"><a href="#benefits-1" class="benefits_icon-wrapper w-inline-block"><div class="benefits_icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 9h3l5-4v14l-5-4H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z" fill="currentColor" fill-opacity="0.2"/>
   <path d="M16 8a5 5 0 0 1 0 8"/>
   <path d="M19 5a9 9 0 0 1 0 14"/>
@@ -1902,7 +1910,7 @@
   <circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/>
   <path d="M6 12c1.5-3 3-3 4.5 0s3 3 4.5 0 3-3 4.5 0"/>
   <circle cx="12" cy="12" r="2" fill="currentColor"/>
-</svg></div></a></div></div></section><section id="benefits-2" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Ear clamp fatigue</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">memory<br/>foam</h2></div><p data-anim="lines-mask">Tight clamping wears you down by hour two. Slow recovery memory foam wrapped in soft protein leather spreads the pressure evenly, so long sessions stay comfortable.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section id="benefits-3" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Stamped joints</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">cast aluminium<br/>hinge</h2></div><p data-anim="lines-mask">Stamped hinges weaken over time. Ours is pressure cast aerospace alloy, rated for twenty five thousand fold cycles, so it still feels tight years in.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section id="benefits-4" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Noise leaks in</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">active noise<br/>cancellation</h2></div><p data-anim="lines-mask">A triple microphone array listens to the world around you and cancels it out in real time, so all that is left is your music.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section class="section is-argument"><div class="argument_container"><div class="padding-global"><div class="padding-section-medium"></div></div><div class="argument_media-container"><div class="w-dyn-list"><div role="list" class="argument_video-stack w-dyn-items"><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6334850dcc5431d6ad8c_Ciao-energy_background_double-litchi.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6368d9dab01e9079172b_Ciao-energy_background_coco-citron.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c632cfcc5c2be704a7281_Ciao-energy_background_kiwi-concombre.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c635429b58e74fa8ad2f6_Ciao-energy_background_peche-blanche.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6340b5992c086557e7f1_Ciao-energy_background_pomme-rhubarbe.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c634c1f5da43c33a9499d_Ciao-energy_background_abricot-framboise.avif"></video></div></div></div></div><div class="argument_svg-container"><div class="argument_svg w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1314 405" fill="none">
+</svg></div></a></div></div></section><section id="benefits-2" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Ear clamp fatigue</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">Memory<br/>Foam</h2></div><p data-anim="lines-mask">Tight clamping wears you down by hour two. Slow recovery memory foam wrapped in soft protein leather spreads the pressure evenly, so long sessions stay comfortable.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section id="benefits-3" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Stamped joints</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">Cast<br/>Aluminium<br/>Hinge</h2></div><p data-anim="lines-mask">Stamped hinges weaken over time. Ours is pressure cast aerospace alloy, rated for twenty five thousand fold cycles, so it still feels tight years in.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section id="benefits-4" class="section is-benefits"><div class="benefits_container"><div class="padding-global"><div class="container-large"><div class="padding-section-medium"><div class="benefits_text"><div class="benefits_max-width"><div class="margin-bottom margin-small"><div class="subhead_wrapper align-center"><div class="subhead"><div class="subhead_icon"><div>×</div></div><div class="subhead_text"><div data-anim="chars-mask">Noise leaks in</div></div></div></div></div><div class="margin-bottom margin-xsmall"><h2 data-anim="chars-mask">Active Noise<br/>Cancellation</h2></div><p data-anim="lines-mask">A triple microphone array listens to the world around you and cancels it out in real time, so all that is left is your music.</p><div class="max-width-xsmall"></div></div></div></div></div></div></div></section><section class="section is-argument"><div class="argument_container"><div class="padding-global"><div class="padding-section-medium"></div></div><div class="argument_media-container"><div class="w-dyn-list"><div role="list" class="argument_video-stack w-dyn-items"><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6334850dcc5431d6ad8c_Ciao-energy_background_double-litchi.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6368d9dab01e9079172b_Ciao-energy_background_coco-citron.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c632cfcc5c2be704a7281_Ciao-energy_background_kiwi-concombre.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c635429b58e74fa8ad2f6_Ciao-energy_background_peche-blanche.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c6340b5992c086557e7f1_Ciao-energy_background_pomme-rhubarbe.avif"></video></div></div><div role="listitem" class="argument_video w-dyn-item"><div class="argument_video-embed w-embed"><video style="width: 100%; height: 100%;" muted loop playsinline preload="none" poster="./cdn.prod.website-files.com/6a0b2e16bc1f4f247bae8461/6a1c634c1f5da43c33a9499d_Ciao-energy_background_abricot-framboise.avif"></video></div></div></div></div><div class="argument_svg-container"><div class="argument_svg w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1314 405" fill="none">
   <path fill-opacity="0.72" d="M151.3,307.13v-1.04c24.5-1.8,44.92-23.23,44.92-48.54,0-31.49-30.74-42.85-70.49-42.85H32.01L0,399.31h124.45c32.54,0,61.71-17.05,61.71-49.32,0-25.55-18.07-40.02-34.86-42.86ZM98.12,352.27h-18.32l4.64-26.32h15.74c7.22,0,12.64,3.36,12.64,11.89l.04-.04c0,10.36-7.78,14.47-14.74,14.47ZM110.24,286.46h-19.11l4.38-24.53h16.27c6.73,0,11.63,3.36,11.63,10.58,0,8-5.42,13.95-13.17,13.95Z" />
   <path fill-opacity="0.72" d="M389.4,214.7l-21.69,127.55c-6.47,36.91-35.38,61.96-87.81,61.96-40.76,0-79.76-16.27-79.76-58.86,0-11.89,3.1-25.31,5.68-40.27l15.48-90.38h74.61l-17.57,99.13c-1.57,8.26-3.63,17.8-3.63,23.22,0,7.52,4.15,11.63,11.11,11.63,9.04,0,12.93-6.96,14.47-15.48l21.42-118.5h67.69Z" />
   <polygon fill-opacity="0.72" points="439.44 189.51 279.35 189.51 283.5 164.98 364.83 57.32 364.83 56.8 310.35 56.8 319.62 4.9 473.77 4.9 469.65 29.43 390.9 137.09 390.9 137.61 448.75 137.61 439.44 189.51" />
@@ -4056,7 +4064,7 @@
     // SplitText
 
     const createLinesMask = (el, options = {}) => {
-      const { stagger = 0.08, duration = 0.7, ease = 'power3.out' } = options;
+      const { stagger = 0.02, duration = 0.35, ease = 'power2.out' } = options;
 
       const split = new SplitText(el, {
         type: 'lines',
@@ -4080,10 +4088,10 @@
         out: ({ delay = 0 } = {}) =>
           gsap.to(targets, {
             yPercent: -110,
-            duration,
-            ease,
-            stagger,
-            delay,
+            duration: 0.22,
+            ease: 'power2.in',
+            stagger: 0.01,
+            delay: 0,
             overwrite: true,
           }),
         revert: () => split.revert(),
@@ -4091,7 +4099,7 @@
     };
 
     const createCharsMask = (el, options = {}) => {
-      const { stagger = 0.01, duration = 0.6, ease = 'power3.out' } = options;
+      const { stagger = 0.006, duration = 0.32, ease = 'power2.out' } = options;
 
       const split = new SplitText(el, {
         type: 'lines,chars',
@@ -4115,10 +4123,10 @@
         out: ({ delay = 0 } = {}) =>
           gsap.to(targets, {
             yPercent: -110,
-            duration,
-            ease,
-            stagger,
-            delay,
+            duration: 0.2,
+            ease: 'power2.in',
+            stagger: 0.004,
+            delay: 0,
             overwrite: true,
           }),
         revert: () => split.revert(),
@@ -4204,7 +4212,7 @@
       let videoEnded = false;
       let entered = false;
       const loaderStartTime = Date.now();
-      const MIN_LOADER_DURATION = 3600; // 3.6s to enjoy the retro pop-art badge, animated arrows, and liquid fill
+      const MIN_LOADER_DURATION = 900; // Snappy dynamic loader - fast reveal without sacrificing visual fidelity
 
       const percentObj = { value: 0 };
       const updatePercent = () => {
@@ -4217,12 +4225,24 @@
       };
       updatePercent();
 
-      // Smooth progressive climb from 0 to 95% over 3.2s
+      // Smooth progressive climb towards 85% over 0.7s
       gsap.to(percentObj, {
-        value: 95,
-        duration: 3.2,
-        ease: 'power1.inOut',
+        value: 85,
+        duration: 0.7,
+        ease: 'power2.out',
         onUpdate: updatePercent,
+      });
+
+      window.addEventListener('assets:progress', (e) => {
+        const val = e.detail?.progress || 0;
+        if (val > percentObj.value) {
+          gsap.to(percentObj, {
+            value: Math.min(95, val),
+            duration: 0.2,
+            ease: 'power1.out',
+            onUpdate: updatePercent,
+          });
+        }
       });
 
       const enterScene = async () => {
@@ -4232,17 +4252,17 @@
         gsap.killTweensOf(percentObj);
         gsap.to(percentObj, {
           value: 100,
-          duration: 0.5,
+          duration: 0.22,
           ease: 'power2.out',
           onUpdate: updatePercent,
         });
 
-        // Hold briefly at 100% so user sees completion before the shutter reveal
-        await new Promise((resolve) => setTimeout(resolve, 450));
+        // Brief hold at 100% so user sees completion before the shutter reveal
+        await new Promise((resolve) => setTimeout(resolve, 140));
 
         const tl = gsap.timeline({
           defaults: { ease: 'power3.inOut' },
-          delay: 0.1,
+          delay: 0.05,
           onComplete: () => {
             document.documentElement.style.overflow = '';
             document.body.style.overflow = '';
@@ -4255,63 +4275,63 @@
         tl.to('.loader_progress_container', {
           autoAlpha: 0,
           y: 8,
-          duration: 0.35,
+          duration: 0.2,
           ease: 'power2.in',
         }, 0);
 
         tl.to('.loader_emblem_mark', {
-          scale: 1.25,
+          scale: 1.2,
           filter: 'drop-shadow(0 0 50px rgba(0, 240, 255, 0.95))',
-          duration: 0.5,
+          duration: 0.35,
           ease: 'power2.out',
-        }, 0.05);
+        }, 0.02);
 
         tl.to('.loader_brand_title', {
           letterSpacing: '0.45em',
-          duration: 0.55,
+          duration: 0.35,
           ease: 'power2.out',
-        }, 0.05);
+        }, 0.02);
 
         tl.to('.loader_brand-box', {
           autoAlpha: 0,
-          scale: 1.08,
-          filter: 'blur(10px)',
-          duration: 0.55,
+          scale: 1.05,
+          filter: 'blur(8px)',
+          duration: 0.35,
           ease: 'power2.in',
-        }, 0.3);
+        }, 0.15);
 
         tl.to(
           loaderWrapper,
           {
             autoAlpha: 0,
-            duration: 0.65,
+            duration: 0.45,
             ease: 'power2.inOut',
             onComplete: () => gsap.set(loaderWrapper, { display: 'none' }),
           },
-          0.4
+          0.2
         );
 
         tl.fromTo(
           canvas,
-          { autoAlpha: 0, scale: 0.94 },
-          { autoAlpha: 1, scale: 1, duration: 0.85, ease: 'power2.out' },
-          0.35
+          { autoAlpha: 0, scale: 0.96 },
+          { autoAlpha: 1, scale: 1, duration: 0.6, ease: 'power2.out' },
+          0.2
         );
 
-        tl.to(document.body, { '--loader-reveal': '0vh', duration: 0.7, ease: 'power2.out' }, 0.35);
+        tl.to(document.body, { '--loader-reveal': '0vh', duration: 0.5, ease: 'power2.out' }, 0.2);
 
         tl.fromTo(
           navbar,
           { autoAlpha: 0, yPercent: -100 },
-          { autoAlpha: 1, yPercent: 0, duration: 0.8, ease: 'power3.out' },
-          0.4
+          { autoAlpha: 1, yPercent: 0, duration: 0.55, ease: 'power3.out' },
+          0.25
         );
 
-        if (hud) tl.set(hud, { autoAlpha: 1 }, 0.45);
-        tl.fromTo(hudLeft, { autoAlpha: 0, x: '-6rem' }, { autoAlpha: 1, x: '0rem', duration: 0.75, ease: 'power3.out' }, 0.45);
-        tl.fromTo(hudRight, { autoAlpha: 0, x: '6rem' }, { autoAlpha: 1, x: '0rem', duration: 0.75, ease: 'power3.out' }, 0.45);
-        tl.fromTo(gammeContainer, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.85, ease: 'power2.out' }, 0.45);
-        tl.fromTo('.hero_swatch_dock', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: 'power3.out' }, 0.55);
+        if (hud) tl.set(hud, { autoAlpha: 1 }, 0.25);
+        tl.fromTo(hudLeft, { autoAlpha: 0, x: '-4rem' }, { autoAlpha: 1, x: '0rem', duration: 0.5, ease: 'power3.out' }, 0.25);
+        tl.fromTo(hudRight, { autoAlpha: 0, x: '4rem' }, { autoAlpha: 1, x: '0rem', duration: 0.5, ease: 'power3.out' }, 0.25);
+        tl.fromTo(gammeContainer, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.55, ease: 'power2.out' }, 0.25);
+        tl.fromTo('.hero_swatch_dock', { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: 'power3.out' }, 0.3);
 
         if (typeof window.loader?.play === 'function') {
           await window.loader.play();
@@ -4723,13 +4743,13 @@
         fade(titles, index);
 
         descReveals[previous]?.out();
-        descReveals[index]?.in({ delay: 0.3 });
+        descReveals[index]?.in({ delay: 0.08 });
 
         titleReveals[previous]?.out();
-        titleReveals[index]?.in({ delay: 0.3 });
+        titleReveals[index]?.in({ delay: 0.08 });
 
         slideReveals[previous]?.out();
-        slideReveals[index]?.in({ delay: 0.3 });
+        slideReveals[index]?.in({ delay: 0.08 });
 
         // Synchronize swatch dock pills with arrow navigation
         document.querySelectorAll('.hero_swatch_pill').forEach((pill, i) => {
@@ -4747,7 +4767,7 @@
         document.documentElement.style.setProperty('--hero-aura-color', HERO_AURA_COLORS[index] || HERO_AURA_COLORS[0]);
       });
 
-      slideReveals[window.carousel.index]?.in({ delay: 0.3 });
+      slideReveals[window.carousel.index]?.in({ delay: 0.1 });
 
       return {
         inActive: (opts) => {
@@ -5080,25 +5100,25 @@
 
         gsap
           .timeline({
-            defaults: { duration: 0.5, ease: 'power2.inOut' },
+            defaults: { duration: 0.35, ease: 'power2.out' },
             scrollTrigger: {
               trigger: section,
               start: 'top bottom',
               end: 'bottom bottom',
               toggleActions: 'play reverse play reverse',
               onEnter: () => {
-                reveal?.in({ delay: 0.35 });
-                gsap.fromTo(section, { '--benefits-line': 0 }, { '--benefits-line': 1, duration: 0.8, ease: 'power3.out', delay: 1 });
+                reveal?.in({ delay: 0.05 });
+                gsap.fromTo(section, { '--benefits-line': 0 }, { '--benefits-line': 1, duration: 0.5, ease: 'power2.out', delay: 0.25 });
               },
               onEnterBack: () => {
-                reveal?.in({ delay: 0.35 });
-                gsap.fromTo(section, { '--benefits-line': 0 }, { '--benefits-line': 1, duration: 0.8, ease: 'power3.out', delay: 1 });
+                reveal?.in({ delay: 0.05 });
+                gsap.fromTo(section, { '--benefits-line': 0 }, { '--benefits-line': 1, duration: 0.5, ease: 'power2.out', delay: 0.25 });
               },
               onLeave: () => reveal?.out(),
               onLeaveBack: () => reveal?.out(),
             },
           })
-          .fromTo(container, { autoAlpha: 0 }, { autoAlpha: 1, delay: 0.35 });
+          .fromTo(container, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.22 });
       });
     };
 
