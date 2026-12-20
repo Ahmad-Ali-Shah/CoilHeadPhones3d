@@ -19,8 +19,19 @@ Interactive WebGL / Three.js 3D product experience featuring **6 colorway finish
 
 ```text
 .
-├── index.html                  # Main interactive Three.js / GSAP product showcase
+├── index.html                  # Semantic page layout & structure
 ├── serve.py                    # Local static dev server
+├── css/
+│   ├── base.css                # Core layout & rendering resets
+│   ├── canvas-3d.css           # Fixed WebGL canvas & 3D stage rules
+│   ├── typography.css          # Responsive fluid typography scale
+│   ├── forms.css               # Pre-order / newsletter form styles
+│   └── themes.css              # Per-finish CSS @property color themes
+├── js/
+│   ├── scene-3d.js             # Three.js / GLTF 3D carousel & colorway engine (ES module)
+│   ├── animations.js           # GSAP ScrollTrigger & kinetic motion transitions
+│   ├── interactions.js         # Variant selection, carousel controls & UI state
+│   └── preorder-ui.js          # Pre-order summary & interactive form bindings
 └── assets/
     ├── models/
     │   ├── horizon-base/       # Base 3D GLTF model & PBR textures

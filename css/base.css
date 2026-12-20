@@ -1,0 +1,199 @@
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -o-font-smoothing: antialiased;
+  }
+
+  /* Lenis */
+  html.lenis {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  /* =========================================================================
+     POP-ART / PAPER-ART HEADPHONE SWATCHES & ANIMATIONS (Inspired by Img 4 & 5)
+     ========================================================================= */
+  .hero_swatch_art {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.35s ease;
+  }
+  .pop_headphone_svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    display: block;
+  }
+  .hero_swatch_pill:hover .hero_swatch_art {
+    transform: scale(1.25) rotate(-6deg);
+  }
+  .hero_swatch_pill.is-active .hero_swatch_art {
+    transform: scale(1.3) translateY(-1px);
+    filter: drop-shadow(0 0 7px rgba(0, 240, 255, 0.65));
+  }
+  .hero_swatch_pill.is-active .hero_swatch_art .pop_shield {
+    stroke-width: 2.2;
+    animation: shieldBeat 2s ease-in-out infinite;
+  }
+
+  /* Edition card pop-art badge */
+  .finish_card_art {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.35s ease;
+  }
+  .finish_card:hover .finish_card_art {
+    transform: scale(1.22) translateY(-3px) rotate(5deg);
+  }
+  .finish_card.is-selected .finish_card_art {
+    transform: scale(1.2);
+  }
+  .finish_card.is-selected .finish_card_art .pop_shield {
+    stroke-width: 2.4;
+    animation: shieldBeat 2s ease-in-out infinite;
+  }
+
+  /* Micro-animations inside the paper-art badge */
+  .hero_swatch_pill:hover .pop_wave_l,
+  .finish_card:hover .pop_wave_l {
+    animation: wavePulseL 0.6s ease-in-out infinite alternate;
+  }
+  .hero_swatch_pill:hover .pop_wave_r,
+  .finish_card:hover .pop_wave_r {
+    animation: wavePulseR 0.6s ease-in-out infinite alternate;
+  }
+  .hero_swatch_pill:hover .pop_spark,
+  .finish_card:hover .pop_spark {
+    animation: sparkFlash 0.5s ease-in-out infinite;
+  }
+  .hero_swatch_pill:hover .pop_cup_l,
+  .finish_card:hover .pop_cup_l {
+    transform-origin: 12px 30px;
+    animation: cupJiggleL 0.8s ease-in-out infinite alternate;
+  }
+  .hero_swatch_pill:hover .pop_cup_r,
+  .finish_card:hover .pop_cup_r {
+    transform-origin: 36px 30px;
+    animation: cupJiggleR 0.8s ease-in-out infinite alternate;
+  }
+
+  @keyframes wavePulseL {
+    0% { transform: translateX(0); opacity: 0.6; }
+    100% { transform: translateX(-3px); opacity: 1; stroke-width: 2.2; }
+  }
+  @keyframes wavePulseR {
+    0% { transform: translateX(0); opacity: 0.6; }
+    100% { transform: translateX(3px); opacity: 1; stroke-width: 2.2; }
+  }
+  @keyframes sparkFlash {
+    0%, 100% { opacity: 0.7; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2) translateY(-1px); }
+  }
+  @keyframes cupJiggleL {
+    0% { transform: rotate(-15deg); }
+    100% { transform: rotate(-22deg) scale(1.05); }
+  }
+  @keyframes cupJiggleR {
+    0% { transform: rotate(15deg); }
+    100% { transform: rotate(22deg) scale(1.05); }
+  }
+  @keyframes shieldBeat {
+    0%, 100% { stroke-opacity: 0.8; }
+    50% { stroke-opacity: 1; filter: drop-shadow(0 0 8px currentColor); }
+  }
+
+  /* Loader Pop-Art Badge Animations (Image 4 Style) */
+  .loader_popart_badge {
+    width: 125px;
+    height: 125px;
+    margin: 0 auto 1.25rem;
+    display: block;
+    filter: drop-shadow(0 8px 30px rgba(0, 240, 255, 0.25));
+  }
+  .loader_moving_arrow {
+    animation: arrowFly 1.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    transform-origin: 80px 80px;
+  }
+  .loader_trail_1 {
+    animation: trailPulse 1.6s ease-in-out infinite;
+  }
+  .loader_trail_2 {
+    animation: trailPulse 1.6s ease-in-out infinite 0.4s;
+  }
+  .pop_tri_1 {
+    animation: triRotate1 14s linear infinite;
+    transform-origin: 80px 80px;
+  }
+  .pop_tri_2 {
+    animation: triRotate2 18s linear infinite;
+    transform-origin: 80px 80px;
+  }
+  .loader_lightning {
+    animation: lightningCrack 1.2s ease-in-out infinite;
+    transform-origin: 80px 20px;
+  }
+  .pop_sound_zigzag {
+    animation: soundEq 0.8s ease-in-out infinite alternate;
+  }
+  .loader_cup_left {
+    animation: cupThumpL 0.6s ease-in-out infinite alternate;
+    transform-origin: 43px 98px;
+  }
+  .loader_cup_right {
+    animation: cupThumpR 0.6s ease-in-out infinite alternate;
+    transform-origin: 117px 98px;
+  }
+
+  @keyframes arrowFly {
+    0% { transform: translateX(-24px); opacity: 0; }
+    25% { opacity: 1; }
+    75% { opacity: 1; }
+    100% { transform: translateX(24px); opacity: 0; }
+  }
+  @keyframes trailPulse {
+    0%, 100% { opacity: 0.2; transform: scaleX(0.7); }
+    50% { opacity: 0.9; transform: scaleX(1.3); }
+  }
+  @keyframes triRotate1 {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  @keyframes triRotate2 {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-360deg); }
+  }
+  @keyframes lightningCrack {
+    0%, 100% { opacity: 0.8; transform: scale(1); filter: drop-shadow(0 0 2px #facc15); }
+    45% { opacity: 0.3; }
+    50% { opacity: 1; transform: scale(1.15) rotate(-4deg); filter: drop-shadow(0 0 10px #facc15); }
+    55% { opacity: 0.5; }
+  }
+  @keyframes soundEq {
+    0% { stroke-dasharray: 4 2; stroke-dashoffset: 0; }
+    100% { stroke-dasharray: 8 4; stroke-dashoffset: 12; }
+  }
+  @keyframes cupThumpL {
+    0% { transform: rotate(-18deg) scale(1); }
+    100% { transform: rotate(-24deg) scale(1.08); }
+  }
+  @keyframes cupThumpR {
+    0% { transform: rotate(18deg) scale(1); }
+    100% { transform: rotate(24deg) scale(1.08); }
+  }

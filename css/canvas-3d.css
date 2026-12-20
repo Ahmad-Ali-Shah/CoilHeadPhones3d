@@ -1,0 +1,291 @@
+canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 1 !important;
+    pointer-events: none;
+  }
+
+  .section {
+    pointer-events: none;
+    position: relative;
+    z-index: 10;
+  }
+  
+  .gamme_container,
+  .profile_container,
+  .benefits_container,
+  .argument_container,
+  .carousel_title-bis-wrapper,
+  .scan_container,
+  .hud {
+    position: fixed;
+    inset: 0;
+    z-index: 20 !important;
+    pointer-events: none;
+  }
+
+  /* Interactive elements */
+  .navbar,
+  .navbar_menu,
+  .carousel_nav,
+  .carousel_arrow,
+  .button,
+  a,
+  button,
+  .faq_question,
+  .form_component {
+    pointer-events: auto !important;
+  }
+
+  /* Clear high-contrast text over 3D headphones */
+  .heading-style-h2,
+  .carousel_title,
+  .carousel_title-b,
+  .carousel_title-embed,
+  .profile_title,
+  .benefits_text h2,
+  .heading-style-custom-2 {
+    position: relative;
+    z-index: 30 !important;
+    color: #ffffff !important;
+    text-shadow: 
+      0 2px 14px rgba(0, 0, 0, 0.95),
+      0 4px 32px rgba(0, 0, 0, 0.85),
+      0 8px 64px rgba(0, 0, 0, 0.75) !important;
+    letter-spacing: -0.01em !important;
+  }
+
+  .profile_desc p,
+  .benefits_text p,
+  .text-size-medium {
+    position: relative;
+    z-index: 30 !important;
+    color: rgba(255, 255, 255, 0.94) !important;
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.95), 0 4px 28px rgba(0, 0, 0, 0.8) !important;
+  }
+
+  /* Ambient radial contrast backing for hero text */
+  .gamme_gradient-blur {
+    background: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 75%) !important;
+    filter: blur(14px) !important;
+    opacity: 0.85 !important;
+    z-index: 15 !important;
+  }
+
+  .benefits_nav {
+    position: fixed;
+    z-index: 25 !important;
+  }
+
+  .loader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: radial-gradient(circle at 50% 48%, #14151b 0%, #06070a 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: all;
+    overflow: hidden;
+  }
+
+  .loader_ambient_glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201, 128, 90, 0.16) 0%, rgba(201, 128, 90, 0) 70%);
+    filter: blur(40px);
+    pointer-events: none;
+    animation: loaderAuraBreath 4s ease-in-out infinite alternate;
+  }
+
+  @keyframes loaderAuraBreath {
+    0% { transform: scale(0.85); opacity: 0.6; }
+    100% { transform: scale(1.2); opacity: 1; }
+  }
+
+  .loader_brand-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 0 2vw;
+  }
+
+  .loader_emblem_wrapper {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .loader_emblem_ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(201, 128, 90, 0.3);
+    pointer-events: none;
+    animation: emblemPulseRing 3.2s cubic-bezier(0.1, 0.8, 0.2, 1) infinite;
+  }
+  .loader_emblem_ring-1 { animation-delay: 0s; }
+  .loader_emblem_ring-2 { animation-delay: 1.05s; }
+  .loader_emblem_ring-3 { animation-delay: 2.1s; }
+
+  @keyframes emblemPulseRing {
+    0% {
+      transform: scale(0.7);
+      opacity: 0.85;
+      border-color: rgba(243, 207, 176, 0.6);
+    }
+    60% {
+      border-color: rgba(201, 128, 90, 0.25);
+    }
+    100% {
+      transform: scale(1.75);
+      opacity: 0;
+      border-color: rgba(201, 128, 90, 0);
+    }
+  }
+
+  .loader_emblem_mark {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 0 28px rgba(201, 128, 90, 0.5));
+    animation: emblemFloatBreath 2.8s ease-in-out infinite;
+  }
+
+  @keyframes emblemFloatBreath {
+    0%, 100% {
+      transform: scale(1);
+      filter: drop-shadow(0 0 22px rgba(201, 128, 90, 0.45));
+    }
+    50% {
+      transform: scale(1.04);
+      filter: drop-shadow(0 0 38px rgba(243, 207, 176, 0.75));
+    }
+  }
+
+  .loader_brand_title {
+    font-family: inherit;
+    font-size: clamp(1.6rem, 3.8vw, 2.8rem);
+    font-weight: 800;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.1;
+    text-indent: 0.32em;
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+  }
+
+  .loader_brand_tagline {
+    margin-top: 0.6rem;
+    font-size: clamp(0.66rem, 1vw, 0.8rem);
+    font-weight: 500;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+    text-indent: 0.38em;
+  }
+
+  .loader_progress_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    margin-top: 2.25rem;
+    position: relative;
+    z-index: 5;
+  }
+
+  .loader_progress_bar {
+    width: min(260px, 55vw);
+    height: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .loader_progress_fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c9805a, #f5d6be);
+    box-shadow: 0 0 10px rgba(201, 128, 90, 0.8);
+    border-radius: 999px;
+    transition: width 0.12s linear;
+  }
+
+  .loader_counter {
+    position: static !important;
+    inset: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    font-family: monospace, sans-serif !important;
+    font-size: 0.82rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.18em !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    text-indent: 0.18em !important;
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  .loader_percent {
+    display: none !important;
+  }
+
+  /* Headphone company pitching typography */
+  .heading-style-h2 {
+    font-size: clamp(2.2rem, 4.8vw, 5rem) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+    text-transform: uppercase !important;
+    line-height: 1.12 !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .profile_desc p {
+    font-size: clamp(1.1rem, 1.4vw, 1.35rem) !important;
+    line-height: 1.6 !important;
+    color: rgba(255, 255, 255, 0.92) !important;
+    max-width: 36ch;
+  }
+
+  .benefits_text h2 {
+    font-size: clamp(2rem, 3.8vw, 4.2rem) !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.01em !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .benefits_text p {
+    font-size: clamp(1.05rem, 1.3vw, 1.25rem) !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+    max-width: 38ch;
+  }
+
+  .subhead_text {
+    font-size: 0.95rem !important;
+    letter-spacing: 0.14em !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+  }
